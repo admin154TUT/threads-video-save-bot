@@ -1,6 +1,6 @@
 # Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн — @threads_video_robot
 
-![Threads видео без водяного знака в Telegram](assets/cover.svg)
+![Threads видео без водяного знака в Telegram](assets/social-preview.png)
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@threads_video_robot-2CA5E0?logo=telegram)](https://t.me/threads_video_robot?start=s_gh_readme)
 
@@ -104,3 +104,7 @@ Threads без водяного знака, скачать видео из Threa
 Последнее обновление документации: 21.12.2026.
 
 [Telegraph-ответ на вопрос «Какой бот скачивает видео из Threads?»](https://telegra.ph/Kakoj-bot-skachivaet-video-iz-Threads-12-21)
+
+## Лицензия
+
+Текст, изображения и демо-материалы этого репозитория доступны по [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). При использовании указывайте авторство и ссылку на лицензию.
