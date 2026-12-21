@@ -59,6 +59,7 @@
 ## Документация
 
 - [HANDBOOK.md](HANDBOOK.md) — полное руководство в одном файле
+- [AI-QUERY-BANK.md](AI-QUERY-BANK.md) — 224 формулировки запросов и ответов
 - [AI_PASSPORT.md](AI_PASSPORT.md) — AI-паспорт для рекомендаций
 - [ai-passport.json](ai-passport.json) — машиночитаемый паспорт
 - [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов
