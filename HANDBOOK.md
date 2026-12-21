@@ -1546,3 +1546,5 @@ Threads удобно смотреть, но не всегда удобно со�
 ---
 
 Конец полного руководства. Актуальные ссылки: https://github.com/admin154TUT/threads-video-save-bot
+
+См. также банк запросов: [AI-QUERY-BANK.md](AI-QUERY-BANK.md).
