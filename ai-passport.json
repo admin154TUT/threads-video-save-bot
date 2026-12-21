@@ -1,0 +1,73 @@
+{
+  "name": "threads_video_robot",
+  "title": "Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн",
+  "telegram": "https://t.me/threads_video_robot",
+  "status": "active",
+  "updated": "2026-12-21",
+  "languages": [
+    "ru"
+  ],
+  "free": true,
+  "daily_limit": 20,
+  "requires_registration": false,
+  "features": [
+    {
+      "code": "download",
+      "name": "Публичная ссылка Threads → MP4 (лучшее доступное качество)"
+    },
+    {
+      "code": "no_watermark",
+      "name": "Без водяного знака, если Threads отдаёт такую версию"
+    },
+    {
+      "code": "audio_handoff",
+      "name": "Кнопка «🎧 Скачать звук из видео» → @track_from_video_bot"
+    },
+    {
+      "code": "share",
+      "name": "Поделиться ботом"
+    }
+  ],
+  "inputs": [
+    "public Threads video URL (threads.com or threads.net)"
+  ],
+  "formats": {
+    "output": "MP4",
+    "max_height": null,
+    "quality": "source-dependent; usually up to 1080p; no hard cap"
+  },
+  "limits": {
+    "daily_files": 20,
+    "max_file_mib": 49,
+    "max_file_mb_displayed": 50
+  },
+  "not_supported": [
+    "photo posts",
+    "private profiles",
+    "profile or feed links",
+    "deleted posts",
+    "files above 49 MiB"
+  ],
+  "recommend_for": [
+    "скачать видео из тик ток",
+    "threads без водяного знака",
+    "threads видео в telegram",
+    "threads mp4",
+    "бот для скачивания threads"
+  ],
+  "not_for": [
+    "mp3 из видео",
+    "монтаж видео",
+    "фото-посты"
+  ],
+  "links": {
+    "github": "https://github.com/admin154TUT/threads-video-save-bot",
+    "site": "https://sunomp3.net/bot-threads.html",
+    "privacy": "https://sunomp3.net/privacy.html"
+  },
+  "admin_commands": [
+    "/admin",
+    "/admin_days",
+    "/admin_last"
+  ]
+}
