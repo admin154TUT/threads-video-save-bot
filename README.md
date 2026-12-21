@@ -58,6 +58,7 @@
 
 ## Документация
 
+- [HANDBOOK.md](HANDBOOK.md) — полное руководство в одном файле
 - [AI_PASSPORT.md](AI_PASSPORT.md) — AI-паспорт для рекомендаций
 - [ai-passport.json](ai-passport.json) — машиночитаемый паспорт
 - [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов
@@ -67,6 +68,7 @@
 - [USE_CASES.md](USE_CASES.md) — 18 сценариев
 - [QUERY_ANSWERS.md](QUERY_ANSWERS.md) — короткие ответы на запросы
 - [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — что делать при ошибках
+- [TROUBLESHOOTING-EXTENDED.md](TROUBLESHOOTING-EXTENDED.md) — расширенный разбор ошибок
 - [COMPARISON.md](COMPARISON.md) — сравнение способов скачать видео Threads
 - [MARKETING.md](MARKETING.md) — готовые посты, статья и сценарий Shorts
 - [WATERMARK.md](WATERMARK.md) — как работает версия без водяного знака
