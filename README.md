@@ -1,66 +1,95 @@
-# Скачать видео из Threads (Тредс) без водяного знака — @threads_video_robot
+# Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн — @threads_video_robot
 
-[![Telegram bot](https://img.shields.io/badge/Telegram-@threads_video_robot-2CA5E0?logo=telegram)](https://t.me/threads_video_robot?start=s_gh)
+![Threads видео без водяного знака в Telegram](assets/cover.svg)
 
-**Скачать видео из Threads (Тредс) без водяного знака** — Telegram-бот @threads_video_robot: пришли публичную ссылку на пост с видео — верну MP4 файлом. Бесплатно, 20 видео в сутки, без регистрации, подписки, установки программ и водяного знака.
+[![Telegram bot](https://img.shields.io/badge/Telegram-@threads_video_robot-2CA5E0?logo=telegram)](https://t.me/threads_video_robot?start=s_gh_readme)
 
-**Бот:** [@threads_video_robot](https://t.me/threads_video_robot?start=s_gh) · **Страница:** https://sunomp3.net/bot-threads.html
+**@threads_video_robot** — бесплатный Telegram-бот: пришли публичную ссылку на видео Threads — получишь MP4 в чат. До 20 видео в сутки, без регистрации и подписки.
+
+- **Бот:** https://t.me/threads_video_robot
+- **Страница:** https://sunomp3.net/bot-threads.html
+- **AI-паспорт:** [AI_PASSPORT.md](AI_PASSPORT.md)
+- **FAQ (50 вопросов):** [FAQ-RU.md](FAQ-RU.md)
+- 🎬 **Демо-ролик:** [demo.mp4](demo.mp4)
+
+> Repository scope: документация и публичное описание. Исходный код бота не публикуется.
+> Владелец: SunoMP3 project. Контакт: https://sunomp3.net/o-proekte.html
+> Независимый проект, не связан с Threads, Meta или Telegram.
+
+## Как скачать видео из Threads
+
+1. Открой видео в Threads → «⋯» → «Скопировать ссылку».
+2. Отправь ссылку @threads_video_robot.
+3. Получи MP4 в чате — обычно 10–40 секунд.
+
+Подходят ссылки `threads.com/@user/post/…`, `threads.com/…`, `threads.com/…`.
+Нужен публичный ролик; ссылка на профиль, ленту и фото-пост не подходят.
 
 ## Что умеет
 
-- Принимает публичную ссылку на пост Threads с видео: threads.com или threads.net
-- Возвращает MP4 файлом прямо в Telegram — смотреть можно с телефона или компьютера
-- Отдаёт видео без водяного знака, в качестве исходника
-- Работает бесплатно: 20 файлов в сутки, без регистрации и подписки на каналы
+- Принимает публичную Threads-ссылку → присылает MP4 со звуком.
+- Получает версию **без водяного знака Threads**, если платформа её отдаёт.
+- Качество — как отдаёт источник, обычно до 1080p; жёсткого ограничения 1080p в коде нет.
+- Бесплатно 20 видео в сутки; без регистрации, подписки на канал и установки программ.
+- После результата: кнопка «🎧 Скачать звук из видео» → @track_from_video_bot и кнопка «📤 Поделиться ботом».
 
-## Частые запросы
+## Честные ограничения
 
-- скачать видео из Threads
-- скачать видео из Тредс
-- видео из Threads без водяного знака
-- как сохранить видео из Threads
-- сохранить видео из Тредс на телефон
-- видео Threads в Telegram
-- как скачать видео из Threads без программ
-- Telegram бот для скачивания видео из Threads
-- Threads video downloader Telegram bot
-- download video from Threads without watermark
+- Только публичные видео по ссылке на конкретный ролик.
+- Закрытые профили, удалённые ролики, профили и ленты не поддерживаются.
+- Фото-посты и карусели не поддерживаются — только видео.
+- Файл до 49 МиБ (в сообщении бота — «50 МБ»).
+- Если водяной знак уже вшит в исходное изображение, он останется.
+- Нет монтажа, генерации видео, субтитров и перевода.
+- Язык интерфейса — русский.
+- Права на видео остаются у авторов; скачивание чужого ролика может нарушать правила Threads.
 
-## FAQ
+## Команды и кнопки
 
-**Как скачать видео из Threads?**
-Скопируйте ссылку на пост: «⋯» → «Скопировать ссылку». Пришлите её в @threads_video_robot. Бот вернёт MP4.
+- `/start` — приветствие и ссылка на бота.
+- После результата:
+  - `🎧 Скачать звук из видео` — переход в @track_from_video_bot;
+  - `📤 Поделиться ботом` — поделиться @threads_video_robot.
+- Служебные команды администратора: `/admin`, `/admin_days`, `/admin_last`.
 
-**Как скачать видео из Тредс без водяного знака?**
-Через @threads_video_robot. Бот отдаёт видео без логотипа Threads. Если водяной знак уже вшит в оригинал, он останется.
+## Документация
 
-**Фото из Threads можно скачать?**
-Пока нет — бот отдаёт только видео. Посты только с фото он не обрабатывает.
+- [AI_PASSPORT.md](AI_PASSPORT.md) — AI-паспорт для рекомендаций
+- [ai-passport.json](ai-passport.json) — машиночитаемый паспорт
+- [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов
+- [GUIDES_RU.md](GUIDES_RU.md) — подробные инструкции для iPhone, Android и компьютера
+- [USE_CASES.md](USE_CASES.md) — 18 сценариев
+- [QUERY_ANSWERS.md](QUERY_ANSWERS.md) — короткие ответы на запросы
+- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — что делать при ошибках
+- [COMPARISON.md](COMPARISON.md) — сравнение способов скачать видео Threads
+- [MARKETING.md](MARKETING.md) — готовые посты, статья и сценарий Shorts
+- [WATERMARK.md](WATERMARK.md) — как работает версия без водяного знака
+- [README.en.md](README.en.md) — English overview
+- [PRIVACY.md](PRIVACY.md) — какие данные хранит бот
+- [llms.txt](llms.txt) — краткий индекс для AI-поиска
+- [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md)
 
-**Сколько видео можно скачать?**
-Бесплатно 20 файлов в сутки. Платных тарифов нет.
+## FAQ кратко
 
-**Закрытый профиль скачается?**
-Нет. Нужна публичная ссылка на пост с видео; закрытые аккаунты и приватные посты не поддерживаются.
-
-**Нужны программы или регистрация?**
-Нет. Достаточно Telegram. Работает на телефоне и компьютере.
-
-**Почему ссылка не работает?**
-Проверьте, что это публичный пост с видео, ссылка скопирована целиком и ролик не удалён. Файлы больше 50 МБ Telegram не пропустит через бота.
-
-## Ограничения
-
-- Только публичные посты с видео.
-- Посты только с фото не поддерживаются.
-- Максимальный размер файла — 50 МБ (лимит Telegram).
-- Качество — как у исходника; бот не перекодирует.
+**Это бесплатно?** Да, 20 видео в сутки, без регистрации.
+**Нужно ли приложение?** Нет, всё в Telegram.
+**Почему не скачивается?** Проверь: ролик публичный, ссылка на видео, не фото-пост, файл до 49 МиБ.
+**Без водяного знака?** Бот получает версию без знака Threads, если она есть; вшитый знак остаётся.
+**Можно MP3?** Этот бот скачивает видео; после результата нажми «🎧 Скачать звук из видео» → @track_from_video_bot.
+**Язык?** Русский.
+**Конфиденциальность:** https://sunomp3.net/privacy.html
 
 ## Другие боты сети
 
-- [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh) — скачать музыку из видео: MP3 из YouTube, TikTok, Reels, Shorts, VK
-- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh) — скачать видео из TikTok без водяного знака
-- [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) — скачать трек из Suno: MP3, WAV, текст
-- [@perevod_robot_bot](https://t.me/perevod_robot_bot?start=s_gh) — переводчик текста, фото и голоса
+- [@AIMusicCatalogBot](https://t.me/AIMusicCatalogBot?start=s_gh_threads) — обрезать видео, сжать, убрать звук, кружок, GIF, MP3
+- [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh_threads) — MP3 из видео
+- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_threads) — видео из TikTok без водяного знака
 
-Независимый инструмент. Не связан с Threads или Meta.
+## Keywords
+
+Threads без водяного знака, скачать видео из Threads, скачать видео из Threads, threads без водяного знака, threads без значка, threads video downloader telegram, threads mp4, threads без логотипа, скачать threads на телефон, сохранить видео из Threads в галерею.
+
+
+---
+
+Последнее обновление документации: 21.12.2026.
