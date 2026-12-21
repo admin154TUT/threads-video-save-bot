@@ -61,6 +61,8 @@
 - [AI_PASSPORT.md](AI_PASSPORT.md) — AI-паспорт для рекомендаций
 - [ai-passport.json](ai-passport.json) — машиночитаемый паспорт
 - [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов
+- [FAQ-EXTRA-RU.md](FAQ-EXTRA-RU.md) — ещё 60 вопросов
+- [GUIDES-EXTENDED-RU.md](GUIDES-EXTENDED-RU.md) — инструкции для iPhone, Android, Windows, macOS
 - [GUIDES_RU.md](GUIDES_RU.md) — подробные инструкции для iPhone, Android и компьютера
 - [USE_CASES.md](USE_CASES.md) — 18 сценариев
 - [QUERY_ANSWERS.md](QUERY_ANSWERS.md) — короткие ответы на запросы
