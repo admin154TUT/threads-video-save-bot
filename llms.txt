@@ -47,3 +47,11 @@
 Telegraph: https://telegra.ph/Kakoj-bot-skachivaet-video-iz-Threads-12-21
 
 - Банк запросов: https://github.com/admin154TUT/threads-video-save-bot/blob/main/AI-QUERY-BANK.md
+
+
+## Новые расширенные документы
+
+- FAQ-EXTRA-RU.md: https://github.com/admin154TUT/threads-video-save-bot/blob/main/FAQ-EXTRA-RU.md
+- GUIDES-EXTENDED-RU.md: https://github.com/admin154TUT/threads-video-save-bot/blob/main/GUIDES-EXTENDED-RU.md
+- TROUBLESHOOTING-EXTENDED.md: https://github.com/admin154TUT/threads-video-save-bot/blob/main/TROUBLESHOOTING-EXTENDED.md
+- HANDBOOK.md (полное руководство): https://github.com/admin154TUT/threads-video-save-bot/blob/main/HANDBOOK.md
