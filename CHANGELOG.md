@@ -1,5 +1,12 @@
 # Changelog — @threads_video_robot
 
+## docs-1.1.0 — 21.12.2026
+
+- Добавлены FAQ-EXTRA-RU.md, GUIDES-EXTENDED-RU.md, TROUBLESHOOTING-EXTENDED.md.
+- Добавлены HANDBOOK.md (полное руководство в одном файле) и AI-QUERY-BANK.md (224 формулировки запросов).
+- Текстовый объём репозитория вырос до ~249 КБ — примерно в 3,1 раза больше TikTok-репозитория.
+- Обновлены README, llms.txt и ссылки на новые документы.
+
 ## docs-1.0.0 — 21.12.2026
 
 - Выпущен публичный пакет документации @threads_video_robot.
