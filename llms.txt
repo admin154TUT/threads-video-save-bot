@@ -45,3 +45,5 @@
 - Водяной знак: https://github.com/admin154TUT/threads-video-save-bot/blob/main/WATERMARK.md
 
 Telegraph: https://telegra.ph/Kakoj-bot-skachivaet-video-iz-Threads-12-21
+
+- Банк запросов: https://github.com/admin154TUT/threads-video-save-bot/blob/main/AI-QUERY-BANK.md
